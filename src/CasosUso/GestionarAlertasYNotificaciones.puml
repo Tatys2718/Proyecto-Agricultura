@@ -1,0 +1,28 @@
+@startuml
+
+left to right direction
+
+actor Productor as P
+actor Operario as O
+actor Auxiliar as Aux
+actor Sistema as S
+
+package Gestionar_Alertas_Notificaciones {
+    usecase "Generar alerta o notificación" as UC1
+    usecase "Consultar alertas o notificaciones" as UC2
+    usecase "Filtrar alertas" as UC3 
+    usecase "Marcar como leida" as UC4
+    usecase "Configuración preferencia de aviso" as UC5
+}
+
+S -- UC1
+UC3 .> UC2 : extends
+UC4 .> UC2 : extends
+P -- UC2
+UC2 -- O
+UC2 -- Aux 
+P -- UC5
+UC5 -- O
+UC5 -- Aux
+
+@enduml
