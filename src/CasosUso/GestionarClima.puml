@@ -1,0 +1,21 @@
+@startuml
+left to right direction
+actor Productor as P
+actor Auxiliar as Aux
+actor Operario as O
+
+package Gestionar_clima {
+    usecase "Consultar condiciones climaticas" as USC1
+    usecase "Consultar pronostico climatico" as USC2
+    usecase "Consultar historial climatico" as USC3
+}
+P -- USC1
+USC1 -- Aux
+USC1 -- O
+P -- USC2
+USC2 -- Aux
+USC2 -- O
+P -- USC3
+USC3 -- Aux
+USC3 -- O
+@enduml

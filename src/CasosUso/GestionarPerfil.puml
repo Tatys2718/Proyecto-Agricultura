@@ -1,0 +1,27 @@
+@startuml
+left to right direction
+
+actor ProductorAgricola as PD
+actor Operario as O
+actor Auxiliar as Aux
+
+
+package Gestionar_Perfil {
+  usecase "Editar Perfil" as UC2
+  usecase "Borrar Perfil" as UC3
+  usecase "Consultar perfil" as UC4
+}
+O -- UC2
+O -- UC3
+O -- UC4
+
+UC2 -- Aux
+UC3 -- Aux
+UC4 -- Aux
+
+PD -- UC2
+PD -- UC3
+PD -- UC4
+
+
+@enduml

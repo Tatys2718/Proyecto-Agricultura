@@ -1,0 +1,43 @@
+@startuml
+left to right direction
+actor ProductoresAgricolas as PD
+actor Admin as A
+actor Operario as O
+actor Auxiliar as Aux
+
+package Sist_Agro {
+    usecase "Gestionar cultivos" as USC1
+    usecase "Administrar usuarios" as USC2
+    usecase "Gestionar perfil" as USC3
+    usecase "Gestionar recomedaciones" as USC4
+    usecase "Administrar finanzas" as USC5
+    usecase "Gestionar tareas" as USC6
+    usecase "Gestionar anomalias" as USC7
+    usecase "Administrar personal" as USC8
+    usecase "Gestionar clima" as USC9
+    usecase "Gestionar Reporte" as USC10
+}
+
+PD -- USC1
+USC1 -- O
+USC2 -- A
+PD -- USC2
+PD -- USC3
+Aux -- USC3
+USC3 -- O
+USC4 -- O
+PD -- USC4
+Aux -- USC4
+PD -- USC5
+USC6 -- O
+Aux -- USC6
+PD -- USC6
+USC7 -- O
+PD -- USC7
+Aux -- USC7
+PD -- USC8
+PD -- USC9
+Aux -- USC9
+O -- USC9
+PD -- USC10
+@enduml

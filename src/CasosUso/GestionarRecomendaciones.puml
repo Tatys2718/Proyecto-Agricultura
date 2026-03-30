@@ -1,0 +1,26 @@
+@startuml
+left to right direction
+
+actor ProductorAgricola as PD
+actor Operario as O
+actor Auxiliar as Aux
+
+package Gestionar_Recomendaciones {
+  usecase "Buscar Recomendacion" as UC1
+  usecase "Ignorar Recomendacion" as UC2
+  usecase "Filtar Recomendacion" as UC3
+  usecase "Reaccionar a recomendación" as UC4
+}
+
+PD -- UC1
+PD -- UC2
+
+PD -- UC4
+UC1 -- O
+UC2 -- O
+
+UC4 -- O
+Aux -- UC1
+UC3 .> UC1: Extends
+
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+left to right direction
+actor Productor as P
+actor Operador as O
+actor Auxiliar as Aux
+
+package Gestionar_Tareas{
+    usecase "Crear tarea" as USC1
+    usecase "Editar tarea" as USC2
+    usecase "Borrar tarea" as USC3
+    usecase "Actualizar estado de tarea" as USC4
+    usecase "Buscar tarea" as USC5
+}
+P -- USC1
+P -- USC2
+P -- USC3
+
+O -- USC4
+O -- USC5
+USC4 -- Aux
+USC5 -- Aux
+
+@enduml

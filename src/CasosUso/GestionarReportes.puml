@@ -1,0 +1,15 @@
+@startuml
+left to right direction
+actor Productor as P
+
+package Gestionar_Reportes{
+    usecase "Generar reporte" as USC1
+    usecase "Consultar reporte" as USC2
+    usecase "Exportar reporte" as USC3
+    usecase "Borrar reporte" as USC4
+}
+P -- USC1
+P -- USC2
+P -- USC3
+P -- USC4
+@enduml

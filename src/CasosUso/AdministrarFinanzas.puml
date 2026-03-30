@@ -1,0 +1,23 @@
+@startuml
+left to right direction
+
+actor ProductorAgricola as PD
+
+package Administrar_Finanzas{
+    usecase "Registrar Finanzas" as USC1
+    usecase "Borrar Finanzas" as USC2
+    usecase "Editar Finanzas" as USC3
+    usecase "Buscar Finanzas" as USC4
+    usecase "Filtrar Finanzas" as USC5
+    usecase "Seleccionar categorias" as USC6
+}
+
+PD -- USC1
+PD -- USC2
+PD -- USC3
+PD -- USC4
+USC5 .> USC4: extends
+USC1 .> USC6 : include
+
+
+@enduml

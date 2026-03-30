@@ -1,0 +1,17 @@
+@startuml
+left to right direction
+actor Productor as P
+left to right direction
+
+package Administrar_Personal {
+  usecase "Crear Personal" as UC1
+  usecase "Buscar Personal" as UC2
+  usecase "Editar Personal" as UC3
+  usecase "Borrar Personal" as UC4
+}
+UC1 -- P
+UC2 -- P
+UC3 -- P
+UC4 -- P
+
+@enduml

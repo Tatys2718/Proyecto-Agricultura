@@ -1,0 +1,23 @@
+@startuml
+left to right direction
+
+actor ProductorAgricola as PD
+actor Operario as O
+
+package Gestionar_Cultivos {
+  usecase "Crear Cultivo" as UC1
+  usecase "Buscar Cultivo" as UC2
+  usecase "Editar Cultivo" as UC3
+  usecase "Borrar Cultivo" as UC4
+  usecase "Filtar Cultivo" as UC5
+}
+
+PD -- UC1
+PD -- UC2
+UC1 -- O
+UC2 -- O
+UC3 .> UC2: extends
+UC4 .> UC2: extends
+UC2 <. UC5: extends
+
+@enduml

@@ -1,0 +1,26 @@
+@startuml
+left to right direction
+actor Auxiliar as Aux
+actor Productor as P
+actor Operario as O
+
+package Gestionar_anomalias {
+    usecase "Crear anomalia" as USC1
+    usecase "Editar anomalia" as USC2
+    usecase "Borrar anomalia" as USC3
+    usecase "Buscar anomalia" as USC4
+}
+
+Aux -- USC1
+O -- USC1
+USC1 -- P
+Aux -- USC2
+O -- USC2
+USC2 -- P
+Aux -- USC3
+O -- USC3
+USC3 -- P
+Aux -- USC4
+O -- USC4
+USC4 -- P
+@enduml

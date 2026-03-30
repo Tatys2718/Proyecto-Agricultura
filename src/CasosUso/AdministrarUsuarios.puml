@@ -1,0 +1,19 @@
+@startuml
+actor Admin as A
+actor Productor as P
+left to right direction
+
+package Administrar_Usuarios {
+  usecase "Crear Usuario" as UC4
+  usecase "Buscar Usuario" as UC1
+  usecase "Editar Usuario" as UC2
+  usecase "Borrar Usuario" as UC3
+}
+A -- UC1
+A -- UC4
+UC4 -- P
+UC1 -- P
+
+UC2 .> UC1: extends
+UC3 .> UC1: extends
+@enduml
