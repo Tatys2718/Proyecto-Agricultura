@@ -16,12 +16,12 @@ package Sist_Agro {
     usecase "Administrar personal" as USC8
     usecase "Gestionar clima" as USC9
     usecase "Gestionar Reporte" as USC10
+    usecase "Gestionar alertas y notificaciones" as USC11  
 }
 
 PD -- USC1
 USC1 -- O
 USC2 -- A
-PD -- USC2
 PD -- USC3
 Aux -- USC3
 USC3 -- O
@@ -40,4 +40,7 @@ PD -- USC9
 Aux -- USC9
 O -- USC9
 PD -- USC10
+PD -- USC11
+O -- USC11
+Aux -- USC11
 @enduml
