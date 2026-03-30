@@ -10,6 +10,6 @@ package Gestionar_Reportes{
 }
 P -- USC1
 P -- USC2
-P -- USC3
 P -- USC4
+USC2 <<. USC3 : extends
 @enduml
