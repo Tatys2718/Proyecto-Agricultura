@@ -7,7 +7,6 @@ actor Operario as O
 actor Auxiliar as Aux
 
 package Gestionar_Alertas_Notificaciones {
-    usecase "Generar alerta o notificación" as UC1
     usecase "Consultar alertas o notificaciones" as UC2
     usecase "Filtrar alertas" as UC3 
     usecase "Marcar como leida" as UC4
