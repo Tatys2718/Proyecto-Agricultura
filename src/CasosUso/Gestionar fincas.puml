@@ -1,0 +1,17 @@
+@startuml
+left to right direction
+
+actor ProductorAgricola as PD
+
+package Gestionar_fincas {
+    usecase "Crear finca" as USC1
+    usecase "Editar finca" as USC2
+    usecase "Eliminar finca" as USC3
+    usecase "Consultar finca" as USC4
+}
+
+PD -- USC1
+PD -- USC2
+PD -- USC3
+PD -- USC4
+@enduml

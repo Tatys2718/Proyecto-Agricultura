@@ -10,6 +10,7 @@ package Gestionar_Cultivos {
   usecase "Editar Cultivo" as UC3
   usecase "Borrar Cultivo" as UC4
   usecase "Filtar Cultivo" as UC5
+  usecase "Seleccionar Finca" as UC6
 }
 
 PD -- UC1
@@ -19,5 +20,5 @@ UC2 -- O
 UC3 .> UC2: extends
 UC4 .> UC2: extends
 UC2 <. UC5: extends
-
+UC1 .> UC6 : include
 @enduml
