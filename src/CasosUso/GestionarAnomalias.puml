@@ -9,6 +9,7 @@ package Gestionar_anomalias {
     usecase "Editar anomalia" as USC2
     usecase "Borrar anomalia" as USC3
     usecase "Buscar anomalia" as USC4
+    usecase "Generar recomendacion" as USC5
 }
 
 Aux -- USC1
@@ -23,4 +24,7 @@ USC3 -- P
 Aux -- USC4
 O -- USC4
 USC4 -- P
+
+USC1 .> USC5: include
+USC2 .> USC5: include
 @enduml

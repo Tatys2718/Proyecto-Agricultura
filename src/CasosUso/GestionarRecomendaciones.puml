@@ -6,10 +6,12 @@ actor Operario as O
 actor Auxiliar as Aux
 
 package Gestionar_Recomendaciones {
-  usecase "Buscar Recomendacion" as UC1
-  usecase "Ignorar Recomendacion" as UC2
-  usecase "Filtar Recomendacion" as UC3
+  usecase "Buscar recomendacion" as UC1
+  usecase "Ignorar recomendacion" as UC2
+  usecase "Filtrar recomendacion" as UC3
   usecase "Reaccionar a recomendación" as UC4
+  usecase "Solicitar recomendación" as UC5
+  usecase "Generar recomendación" as UC6
 }
 
 PD -- UC1
@@ -23,4 +25,6 @@ UC4 -- O
 Aux -- UC1
 UC3 .> UC1: Extends
 
+PD -- UC5
+UC5 .> UC6: include
 @enduml
