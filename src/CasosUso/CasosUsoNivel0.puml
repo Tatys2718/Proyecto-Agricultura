@@ -22,6 +22,7 @@ package Sist_Agro {
 PD -- USC1
 USC1 -- O
 USC2 -- A
+PD -- USC2
 PD -- USC3
 Aux -- USC3
 USC3 -- O
