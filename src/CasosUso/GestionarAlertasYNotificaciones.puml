@@ -5,7 +5,6 @@ left to right direction
 actor Productor as P
 actor Operario as O
 actor Auxiliar as Aux
-actor Sistema as S
 
 package Gestionar_Alertas_Notificaciones {
     usecase "Generar alerta o notificación" as UC1
@@ -15,7 +14,6 @@ package Gestionar_Alertas_Notificaciones {
     usecase "Configuración preferencia de aviso" as UC5
 }
 
-S -- UC1
 UC3 .> UC2 : extends
 UC4 .> UC2 : extends
 P -- UC2
