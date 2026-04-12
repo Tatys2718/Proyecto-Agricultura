@@ -8,6 +8,9 @@ package Gestionar_clima {
     usecase "Consultar condiciones climaticas" as USC1
     usecase "Consultar pronostico climatico" as USC2
     usecase "Consultar historial climatico" as USC3
+    usecase "Recibir dato climatico" as USC4
+    usecase "Generar alerta o notificacion" as USC5
+    usecase "Generar recomendacion" as USC6
 }
 P -- USC1
 USC1 -- Aux
@@ -18,4 +21,9 @@ USC2 -- O
 P -- USC3
 USC3 -- Aux
 USC3 -- O
+
+USC1 .> USC4 : include
+USC4 <. USC2 : include
+USC5 <. USC4 : include
+USC4 .> USC6 : include
 @enduml

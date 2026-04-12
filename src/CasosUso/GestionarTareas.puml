@@ -10,6 +10,7 @@ package Gestionar_Tareas{
     usecase "Borrar tarea" as USC3
     usecase "Actualizar estado de tarea" as USC4
     usecase "Buscar tarea" as USC5
+    usecase "Generar alerta o notificacion" as USC6
 }
 P -- USC1
 P -- USC2
@@ -20,4 +21,8 @@ O -- USC5
 USC4 -- Aux
 USC5 -- Aux
 
+USC1 .> USC6 : include
+USC6 <. USC2 : include
+USC3 .> USC6 : include
+USC4 .> USC6 : include
 @enduml
