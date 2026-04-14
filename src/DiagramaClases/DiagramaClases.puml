@@ -1,0 +1,51 @@
+@startuml
+
+class Usuario
+class Administrador
+class Agricultor
+class Operario
+class Auxiliar
+class Perfil
+class Finca
+class Cultivo
+class Clima
+class Recomendacion
+class Tarea
+class Alerta
+class Reporte
+class Finanzas
+class Personal
+class Anomalia
+class Ubicacion
+
+Usuario <|-- Administrador
+Usuario <|-- Agricultor
+Usuario <|-- Operario
+Usuario <|-- Auxiliar
+
+Finca "1" o-- "1" Ubicacion : esta en
+Usuario "1" *-- "1" Perfil : tiene
+Agricultor "1" o-- "1..*" Finca : gestiona
+Finca "1" *-- "1..*" Cultivo : contiene
+Ubicacion "1" o-- "0..*" Clima : consulta
+
+Cultivo "1" *-- "0..*" Recomendacion : genera
+Cultivo "1" *-- "0..*" Tarea : tiene
+Cultivo "1" *-- "0..*" Anomalia : presenta
+
+Anomalia "1" --> "1" Recomendacion : genera
+
+Usuario "1" o-- "0..*" Alerta : recibe
+Agricultor "1" o-- "0..*" Reporte : genera
+
+Finca "1" *-- "0..*" Finanzas : registra
+Finca "1" o-- "0..*" Personal : tiene
+Tarea "1" o-- "1..*" Auxiliar : tiene
+Tarea "1" o-- "1..*" Operario : tiene
+
+Clima "1" --> "0..1" Recomendacion : genera
+Clima "1" --> "0..1" Alerta : genera
+
+Recomendacion "1" --> "1" Alerta : genera
+
+@enduml
