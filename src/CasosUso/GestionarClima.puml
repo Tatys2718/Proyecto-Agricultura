@@ -24,7 +24,7 @@ USC3 -- O
 
 USC1 .> USC4 : include
 USC4 <. USC2 : include
-USC5 .> USC4 : exclude
-USC4 <. USC6 : exclude
+USC5 .> USC4 : extends
+USC4 <. USC6 : extends
 USC6 .> USC5 : include
 @enduml
